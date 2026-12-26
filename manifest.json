@@ -1,0 +1,13 @@
+
+{
+  "id": "/",
+  "name": "Dipesh Kharel",
+  "short_name": "Dipesh",
+  "description": "Personal Portfolio",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait"
+}
